@@ -1,0 +1,110 @@
+{
+ "countersignature": {
+  "countersigned_at_utc": "2026-12-11T16:41:51Z",
+  "record_sha256": "06f16b9637a5721878e27b67586b6610c8314a5f827af01290563b12ca47fa57",
+  "register_key_id": "97052368d6a81754",
+  "register_signature": "1af8fe3b4601327cf5ce64e5af476a857d7e28d6b1a5edde649bbac1f718dd1e5a759ed7f1b434d66737d14346b4e2f59568d4dc5c521d66a1a31fa536042f01",
+  "serial": 65539
+ },
+ "machine_key_id": "2046dbb32899b7c7",
+ "machine_public_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAfXAYcPNmClShMj4IjQ815J8Iv9NetganFh+Wg/iNdIQ=\n-----END PUBLIC KEY-----\n",
+ "record": {
+  "artist_id": "mega_collection",
+  "artist_mark": "COL",
+  "artist_name": "Colon",
+  "consent": {
+   "date": "2026-11-24",
+   "party": "Colin Brian Hancock",
+   "scope": {
+    "commercial_outputs": true,
+    "generate": "operator_only"
+   },
+   "statement_sha256": "d647bc0e9a30614a0af18676d1a249d82a94612e8f23b0fa1c4124ae1c8bfb06"
+  },
+  "measured": {
+   "abstention": {
+    "control": {
+     "bar": 0.9,
+     "met": true,
+     "n": 48,
+     "rate": 0.9167,
+     "refused": 44
+    },
+    "device": "cuda",
+    "gain_min": 0.3345,
+    "loss_max": 0.8947,
+    "measured_at_utc": "2026-12-11T14:52:35.002725+00:00",
+    "n_outputs": 48,
+    "own_accepted": 44
+   },
+   "calibration": null,
+   "heldout": {
+    "best_epoch": 40,
+    "best_heldout_margin": null,
+    "best_within_noise": null,
+    "heldout_tracks": 5
+   },
+   "index_fresh": true,
+   "scorecard": true,
+   "served": {
+    "checkpoint": "best",
+    "epoch": 40,
+    "rule": "final"
+   }
+  },
+  "model": {
+   "adapter_sha256": "79394e142279312bbe3a75cdb492eef416b83fc4d90b59969cbac2447ad626d9",
+   "base_model": "ace-step-1.5 (turbo)",
+   "base_model_commit": null,
+   "base_model_id": "acestep-1.5@turbo",
+   "base_model_licence": "MIT",
+   "card_schema_version": "1.1.0",
+   "card_sha256": "1836c37fcc1347e68f66ddd0c625a3ff1648a107d0f9cfdcd8badd875b996b1f",
+   "checkpoint": "best",
+   "engine_commit": "ca1e85fe9430179831e6bc6be790c332190a3866",
+   "machine_key_id": "2046dbb32899b7c7",
+   "run_id": "run_20261124_044355_371519",
+   "trained_at_utc": "2026-11-24T07:55:40.573542+00:00",
+   "watermark_payload": 1267,
+   "workshop_commit": "ef692886"
+  },
+  "provenance": {
+   "config_hash": "70cb8ac67d30cbbff5310e985db5cbc73d5c9d9efb7ae31cf1248f8b17f13efa",
+   "dataset_hash": "khaos.dataset_hash/2:5e76dcd5daeed4457f23e27e70f3914226c81b9f0ae359087bd9e4c482cd0910",
+   "seed": 42
+  },
+  "public_view": "model",
+  "published_at_utc": "2026-12-11T16:41:50.845318+00:00",
+  "record_version": "guild.register.record/1",
+  "training_set": {
+   "data_kinds": [
+    "sections of the full mix, each with a written description",
+    "the sung words, where a section has them"
+   ],
+   "declaration": {
+    "by": "artist",
+    "declared": 39,
+    "layers": [
+     "composition",
+     "recording",
+     "performers",
+     "voices",
+     "society"
+    ],
+    "of": 39,
+    "version": "khaos.declaration/2"
+   },
+   "rights_sha256": "ecd0aa9ee5acef90927b1ffecf129a19b09240ab65eaadff483ced57309478bb",
+   "track_count": 39,
+   "tracks": [],
+   "tracks_without_rights": 0,
+   "writers_agreed": false
+  }
+ },
+ "record_sha256": "06f16b9637a5721878e27b67586b6610c8314a5f827af01290563b12ca47fa57",
+ "serial": 65539,
+ "served": [],
+ "state": "registered",
+ "withdraw_reason": null,
+ "withdrawn_at": null
+}
