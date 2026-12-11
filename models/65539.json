@@ -104,7 +104,7 @@
  "record_sha256": "06f16b9637a5721878e27b67586b6610c8314a5f827af01290563b12ca47fa57",
  "serial": 65539,
  "served": [],
- "state": "registered",
- "withdraw_reason": null,
- "withdrawn_at": null
+ "state": "withdrawn",
+ "withdraw_reason": "Replaced by registration 65540.",
+ "withdrawn_at": "2026-12-11T18:15:50Z"
 }
